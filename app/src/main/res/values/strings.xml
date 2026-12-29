@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeGuard DPC</string>
+    <string name="device_admin_description">Enforces browser restrictions, adult-content DNS filtering, and uninstall protection.</string>
+    <string name="accessibility_service_label">SafeGuard In-App Browser Guard</string>
+    <string name="accessibility_service_description">Blocks in-app browsers, WebViews, and incognito prompts from bypassing device filtering.</string>
+    <string name="status_owner_active">Device Owner: ACTIVE</string>
+    <string name="status_owner_inactive">Device Owner: NOT SET (run ADB command in README)</string>
+    <string name="status_guard_active">In-App Browser Guard: ENABLED</string>
+    <string name="status_guard_inactive">In-App Browser Guard: DISABLED</string>
+    <string name="btn_apply_policies">Apply All Lock Policies</string>
+    <string name="btn_open_accessibility">Enable In-App Browser Guard</string>
+    <string name="btn_test_filter">Test Adult Filter (Cloudflare)</string>
+    <string name="btn_refresh">Refresh Status</string>
+</resources>
